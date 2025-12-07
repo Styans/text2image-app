@@ -1,0 +1,20 @@
+# Virtual environments
+.venv/
+.venv311/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Model caches
+cache/
+huggingface/
+models/
+weights/
+
+# Env files
+.env
+
+# System files
+.DS_Store
+Thumbs.db
